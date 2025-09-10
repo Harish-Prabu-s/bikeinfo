@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>BikeInfo — Detail</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="assets/css/style.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+<header class="fixed w-full z-50 bg-white/80 dark:bg-gray-800/80 backdrop-blur">
+  <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between"><a href="index.html" class="flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-yellow-500 flex items-center justify-center font-extrabold text-black">BI</div><div class="text-lg font-bold">BikeInfo</div></a><nav class="hidden md:flex gap-6 items-center"><a href="index.html">Home</a><a href="bikes.html">Bikes</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="login.html" class="px-4 py-2 bg-yellow-500 text-black rounded-lg">Login</a></nav></div>
+</header>
+<main class="pt-28 max-w-5xl mx-auto px-6">
+  <div class="grid md:grid-cols-2 gap-8 items-start">
+    <div><img id="bikeImg" src="assets/images/150cc/bike1.jpg" class="w-full rounded-2xl shadow"></div>
+    <div>
+      <h1 id="bikeName" class="text-3xl font-extrabold">Bike Name</h1>
+      <p id="bikeDesc" class="text-gray-600 dark:text-gray-300 mt-2">Description</p>
+      <div class="mt-6 grid grid-cols-2 gap-4 text-sm">
+        <div class="p-4 bg-white dark:bg-gray-800 rounded-lg shadow"><h3 class="font-semibold">Engine</h3><p id="bikeCC">600 cc</p></div>
+        <div class="p-4 bg-white dark:bg-gray-800 rounded-lg shadow"><h3 class="font-semibold">Price</h3><p id="bikePrice">₹0</p></div>
+        <div class="p-4 bg-white dark:bg-gray-800 rounded-lg shadow"><h3 class="font-semibold">Top Speed</h3><p id="bikeSpeed">—</p></div>
+        <div class="p-4 bg-white dark:bg-gray-800 rounded-lg shadow"><h3 class="font-semibold">Mileage</h3><p id="bikeMileage">—</p></div>
+      </div>
+      <div class="mt-6 flex gap-3"><a id="bookBtn" href="#" class="px-6 py-3 bg-yellow-500 text-black rounded-lg">Book Now</a><a href="bikes.html" class="px-6 py-3 bg-gray-200 dark:bg-gray-700 rounded-lg">Back</a></div>
+    </div>
+  </div>
+  <section class="mt-12"><h2 class="text-2xl font-bold mb-4">Specifications</h2><div class="grid md:grid-cols-3 gap-6 text-sm"><div class="p-4 bg-white dark:bg-gray-800 rounded-lg shadow"><h3 class="font-semibold">Brakes</h3><p>Disc Front & Rear</p></div><div class="p-4 bg-white dark:bg-gray-800 rounded-lg shadow"><h3 class="font-semibold">Weight</h3><p>180 kg</p></div><div class="p-4 bg-white dark:bg-gray-800 rounded-lg shadow"><h3 class="font-semibold">Fuel Tank</h3><p>14 L</p></div></div></section>
+</main>
+<footer class="mt-16 bg-gray-900 text-gray-300 py-8 text-center"><p>© 2025 BikeInfo</p></footer>
+<script src="assets/js/main.js"></script>
+<script>
+function qs(key){ return new URLSearchParams(window.location.search).get(key); }
+document.addEventListener('DOMContentLoaded', function(){
+  const name = qs('name') || 'Bike';
+  const cc = qs('cc') || '600';
+  const price = qs('price') || '0';
+  const img = qs('img') || 'assets/images/150cc/bike1.jpg';
+  document.getElementById('bikeName').textContent = name;
+  document.getElementById('bikeDesc').textContent = cc + 'cc performance bike (demo)';
+  document.getElementById('bikeCC').textContent = cc + ' cc';
+  document.getElementById('bikePrice').textContent = '₹' + Number(price).toLocaleString('en-IN');
+  document.getElementById('bikeImg').src = img;
+  document.getElementById('bookBtn').href = '#';
+});
+</script>
+</body>
+</html>

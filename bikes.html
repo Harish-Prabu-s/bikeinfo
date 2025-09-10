@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>BikeInfo — Bikes</title>
+<script src="https://cdn.tailwindcss.com"></script><link href="style.css" rel="stylesheet"><link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet"></head>
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+<header class="fixed w-full z-50 bg-white/80 dark:bg-gray-800/80 backdrop-blur"><div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between"><a href="index.html" class="flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-yellow-500 flex items-center justify-center font-extrabold text-black">BI</div><div class="text-lg font-bold">BikeInfo</div></a><nav class="hidden md:flex gap-6 items-center"><a href="index.html">Home</a><a href="bikes.html" class="text-yellow-500">Bikes</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="login.html" class="px-4 py-2 bg-yellow-500 text-black rounded-lg">Login</a></nav></div></header>
+<main class="pt-28 max-w-7xl mx-auto px-6">
+<h1 class="text-3xl font-extrabold mb-6">Browse Bikes</h1>
+<div class="flex gap-3 mb-6"><a href="#150cc" class="px-4 py-2 bg-yellow-500 rounded">150cc</a><a href="#600cc" class="px-4 py-2 bg-yellow-500 rounded">600cc</a><a href="#1000cc" class="px-4 py-2 bg-yellow-500 rounded">1000cc</a><a href="compare.html" class="px-4 py-2 bg-gray-200 rounded">Compare (<span id="cmpCount">0</span>)</a></div>
+<section id="150cc" class="mb-12"><h2 class="text-2xl font-bold mb-4">150cc Bikes</h2><div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike1.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 1</h3>
+    <p class="text-sm text-gray-500">₹86,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+1&cc=150&price=86,000&img=assets/images/150cc/bike1.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-1',name:'150cc Bike 1',cc:150,price:86,000,img:'assets/images/150cc/bike1.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike2.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 2</h3>
+    <p class="text-sm text-gray-500">₹87,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+2&cc=150&price=87,000&img=assets/images/150cc/bike2.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-2',name:'150cc Bike 2',cc:150,price:87,000,img:'assets/images/150cc/bike2.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike3.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 3</h3>
+    <p class="text-sm text-gray-500">₹88,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+3&cc=150&price=88,000&img=assets/images/150cc/bike3.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-3',name:'150cc Bike 3',cc:150,price:88,000,img:'assets/images/150cc/bike3.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike4.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 4</h3>
+    <p class="text-sm text-gray-500">₹89,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+4&cc=150&price=89,000&img=assets/images/150cc/bike4.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-4',name:'150cc Bike 4',cc:150,price:89,000,img:'assets/images/150cc/bike4.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike5.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 5</h3>
+    <p class="text-sm text-gray-500">₹90,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+5&cc=150&price=90,000&img=assets/images/150cc/bike5.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-5',name:'150cc Bike 5',cc:150,price:90,000,img:'assets/images/150cc/bike5.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike6.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 6</h3>
+    <p class="text-sm text-gray-500">₹91,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+6&cc=150&price=91,000&img=assets/images/150cc/bike6.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-6',name:'150cc Bike 6',cc:150,price:91,000,img:'assets/images/150cc/bike6.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike7.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 7</h3>
+    <p class="text-sm text-gray-500">₹92,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+7&cc=150&price=92,000&img=assets/images/150cc/bike7.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-7',name:'150cc Bike 7',cc:150,price:92,000,img:'assets/images/150cc/bike7.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike8.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 8</h3>
+    <p class="text-sm text-gray-500">₹93,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+8&cc=150&price=93,000&img=assets/images/150cc/bike8.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-8',name:'150cc Bike 8',cc:150,price:93,000,img:'assets/images/150cc/bike8.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike9.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 9</h3>
+    <p class="text-sm text-gray-500">₹94,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+9&cc=150&price=94,000&img=assets/images/150cc/bike9.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-9',name:'150cc Bike 9',cc:150,price:94,000,img:'assets/images/150cc/bike9.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike10.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 10</h3>
+    <p class="text-sm text-gray-500">₹95,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+10&cc=150&price=95,000&img=assets/images/150cc/bike10.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-10',name:'150cc Bike 10',cc:150,price:95,000,img:'assets/images/150cc/bike10.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike11.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 11</h3>
+    <p class="text-sm text-gray-500">₹96,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+11&cc=150&price=96,000&img=assets/images/150cc/bike11.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-11',name:'150cc Bike 11',cc:150,price:96,000,img:'assets/images/150cc/bike11.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike12.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 12</h3>
+    <p class="text-sm text-gray-500">₹97,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+12&cc=150&price=97,000&img=assets/images/150cc/bike12.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-12',name:'150cc Bike 12',cc:150,price:97,000,img:'assets/images/150cc/bike12.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike13.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 13</h3>
+    <p class="text-sm text-gray-500">₹98,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+13&cc=150&price=98,000&img=assets/images/150cc/bike13.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-13',name:'150cc Bike 13',cc:150,price:98,000,img:'assets/images/150cc/bike13.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike14.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 14</h3>
+    <p class="text-sm text-gray-500">₹99,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+14&cc=150&price=99,000&img=assets/images/150cc/bike14.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-14',name:'150cc Bike 14',cc:150,price:99,000,img:'assets/images/150cc/bike14.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike15.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 15</h3>
+    <p class="text-sm text-gray-500">₹100,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+15&cc=150&price=100,000&img=assets/images/150cc/bike15.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-15',name:'150cc Bike 15',cc:150,price:100,000,img:'assets/images/150cc/bike15.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike16.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 16</h3>
+    <p class="text-sm text-gray-500">₹101,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+16&cc=150&price=101,000&img=assets/images/150cc/bike16.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-16',name:'150cc Bike 16',cc:150,price:101,000,img:'assets/images/150cc/bike16.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike17.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 17</h3>
+    <p class="text-sm text-gray-500">₹102,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+17&cc=150&price=102,000&img=assets/images/150cc/bike17.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-17',name:'150cc Bike 17',cc:150,price:102,000,img:'assets/images/150cc/bike17.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike18.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 18</h3>
+    <p class="text-sm text-gray-500">₹103,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+18&cc=150&price=103,000&img=assets/images/150cc/bike18.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-18',name:'150cc Bike 18',cc:150,price:103,000,img:'assets/images/150cc/bike18.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike19.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 19</h3>
+    <p class="text-sm text-gray-500">₹104,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+19&cc=150&price=104,000&img=assets/images/150cc/bike19.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-19',name:'150cc Bike 19',cc:150,price:104,000,img:'assets/images/150cc/bike19.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike20.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">150cc Bike 20</h3>
+    <p class="text-sm text-gray-500">₹105,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=150cc+Bike+20&cc=150&price=105,000&img=assets/images/150cc/bike20.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'150cc-20',name:'150cc Bike 20',cc:150,price:105,000,img:'assets/images/150cc/bike20.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+</div></section><section id="600cc" class="mb-12"><h2 class="text-2xl font-bold mb-4">600cc Bikes</h2><div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike21.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 1</h3>
+    <p class="text-sm text-gray-500">₹605,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+1&cc=600&price=605,000&img=assets/images/600cc/bike1.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-1',name:'600cc Bike 1',cc:600,price:605,000,img:'assets/images/600cc/bike1.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike22.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 2</h3>
+    <p class="text-sm text-gray-500">₹610,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+2&cc=600&price=610,000&img=assets/images/600cc/bike2.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-2',name:'600cc Bike 2',cc:600,price:610,000,img:'assets/images/600cc/bike2.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike23.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 3</h3>
+    <p class="text-sm text-gray-500">₹615,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+3&cc=600&price=615,000&img=assets/images/600cc/bike3.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-3',name:'600cc Bike 3',cc:600,price:615,000,img:'assets/images/600cc/bike3.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike24.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 4</h3>
+    <p class="text-sm text-gray-500">₹620,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+4&cc=600&price=620,000&img=assets/images/600cc/bike4.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-4',name:'600cc Bike 4',cc:600,price:620,000,img:'assets/images/600cc/bike4.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike25.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 5</h3>
+    <p class="text-sm text-gray-500">₹625,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+5&cc=600&price=625,000&img=assets/images/600cc/bike5.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-5',name:'600cc Bike 5',cc:600,price:625,000,img:'assets/images/600cc/bike5.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike26.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 6</h3>
+    <p class="text-sm text-gray-500">₹630,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+6&cc=600&price=630,000&img=assets/images/600cc/bike6.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-6',name:'600cc Bike 6',cc:600,price:630,000,img:'assets/images/600cc/bike6.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike27.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 7</h3>
+    <p class="text-sm text-gray-500">₹635,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+7&cc=600&price=635,000&img=assets/images/600cc/bike7.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-7',name:'600cc Bike 7',cc:600,price:635,000,img:'assets/images/600cc/bike7.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike28.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 8</h3>
+    <p class="text-sm text-gray-500">₹640,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+8&cc=600&price=640,000&img=assets/images/600cc/bike8.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-8',name:'600cc Bike 8',cc:600,price:640,000,img:'assets/images/600cc/bike8.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike29.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 9</h3>
+    <p class="text-sm text-gray-500">₹645,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+9&cc=600&price=645,000&img=assets/images/600cc/bike9.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-9',name:'600cc Bike 9',cc:600,price:645,000,img:'assets/images/600cc/bike9.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike20.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 10</h3>
+    <p class="text-sm text-gray-500">₹650,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+10&cc=600&price=650,000&img=assets/images/600cc/bike10.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-10',name:'600cc Bike 10',cc:600,price:650,000,img:'assets/images/600cc/bike10.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike31.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 11</h3>
+    <p class="text-sm text-gray-500">₹655,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+11&cc=600&price=655,000&img=assets/images/600cc/bike11.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-11',name:'600cc Bike 11',cc:600,price:655,000,img:'assets/images/600cc/bike11.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike32.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 12</h3>
+    <p class="text-sm text-gray-500">₹660,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+12&cc=600&price=660,000&img=assets/images/600cc/bike12.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-12',name:'600cc Bike 12',cc:600,price:660,000,img:'assets/images/600cc/bike12.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike33.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 13</h3>
+    <p class="text-sm text-gray-500">₹665,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+13&cc=600&price=665,000&img=assets/images/600cc/bike13.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-13',name:'600cc Bike 13',cc:600,price:665,000,img:'assets/images/600cc/bike13.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike34.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 14</h3>
+    <p class="text-sm text-gray-500">₹670,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+14&cc=600&price=670,000&img=assets/images/600cc/bike14.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-14',name:'600cc Bike 14',cc:600,price:670,000,img:'assets/images/600cc/bike14.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike35.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 15</h3>
+    <p class="text-sm text-gray-500">₹675,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+15&cc=600&price=675,000&img=assets/images/600cc/bike15.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-15',name:'600cc Bike 15',cc:600,price:675,000,img:'assets/images/600cc/bike15.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike36.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 16</h3>
+    <p class="text-sm text-gray-500">₹680,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+16&cc=600&price=680,000&img=assets/images/600cc/bike16.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-16',name:'600cc Bike 16',cc:600,price:680,000,img:'assets/images/600cc/bike16.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike37.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 17</h3>
+    <p class="text-sm text-gray-500">₹685,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+17&cc=600&price=685,000&img=assets/images/600cc/bike17.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-17',name:'600cc Bike 17',cc:600,price:685,000,img:'assets/images/600cc/bike17.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike38.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 18</h3>
+    <p class="text-sm text-gray-500">₹690,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+18&cc=600&price=690,000&img=assets/images/600cc/bike18.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-18',name:'600cc Bike 18',cc:600,price:690,000,img:'assets/images/600cc/bike18.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike39.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 19</h3>
+    <p class="text-sm text-gray-500">₹695,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+19&cc=600&price=695,000&img=assets/images/600cc/bike19.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-19',name:'600cc Bike 19',cc:600,price:695,000,img:'assets/images/600cc/bike19.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike40.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">600cc Bike 20</h3>
+    <p class="text-sm text-gray-500">₹700,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=600cc+Bike+20&cc=600&price=700,000&img=assets/images/600cc/bike20.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'600cc-20',name:'600cc Bike 20',cc:600,price:700,000,img:'assets/images/600cc/bike20.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+</div></section><section id="1000cc" class="mb-12"><h2 class="text-2xl font-bold mb-4">1000cc Bikes</h2><div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike41.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 1</h3>
+    <p class="text-sm text-gray-500">₹1,208,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+1&cc=1000&price=1,208,000&img=assets/images/1000cc/bike1.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-1',name:'1000cc Bike 1',cc:1000,price:1,208,000,img:'assets/images/1000cc/bike1.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike42.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 2</h3>
+    <p class="text-sm text-gray-500">₹1,216,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+2&cc=1000&price=1,216,000&img=assets/images/1000cc/bike2.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-2',name:'1000cc Bike 2',cc:1000,price:1,216,000,img:'assets/images/1000cc/bike2.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike43.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 3</h3>
+    <p class="text-sm text-gray-500">₹1,224,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+3&cc=1000&price=1,224,000&img=assets/images/1000cc/bike3.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-3',name:'1000cc Bike 3',cc:1000,price:1,224,000,img:'assets/images/1000cc/bike3.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike44.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 4</h3>
+    <p class="text-sm text-gray-500">₹1,232,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+4&cc=1000&price=1,232,000&img=assets/images/1000cc/bike4.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-4',name:'1000cc Bike 4',cc:1000,price:1,232,000,img:'assets/images/1000cc/bike4.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike45.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 5</h3>
+    <p class="text-sm text-gray-500">₹1,240,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+5&cc=1000&price=1,240,000&img=assets/images/1000cc/bike5.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-5',name:'1000cc Bike 5',cc:1000,price:1,240,000,img:'assets/images/1000cc/bike5.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike46.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 6</h3>
+    <p class="text-sm text-gray-500">₹1,248,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+6&cc=1000&price=1,248,000&img=assets/images/1000cc/bike6.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-6',name:'1000cc Bike 6',cc:1000,price:1,248,000,img:'assets/images/1000cc/bike6.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike47.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 7</h3>
+    <p class="text-sm text-gray-500">₹1,256,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+7&cc=1000&price=1,256,000&img=assets/images/1000cc/bike7.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-7',name:'1000cc Bike 7',cc:1000,price:1,256,000,img:'assets/images/1000cc/bike7.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike48.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 8</h3>
+    <p class="text-sm text-gray-500">₹1,264,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+8&cc=1000&price=1,264,000&img=assets/images/1000cc/bike8.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-8',name:'1000cc Bike 8',cc:1000,price:1,264,000,img:'assets/images/1000cc/bike8.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike49.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 9</h3>
+    <p class="text-sm text-gray-500">₹1,272,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+9&cc=1000&price=1,272,000&img=assets/images/1000cc/bike9.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-9',name:'1000cc Bike 9',cc:1000,price:1,272,000,img:'assets/images/1000cc/bike9.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike50.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 10</h3>
+    <p class="text-sm text-gray-500">₹1,280,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+10&cc=1000&price=1,280,000&img=assets/images/1000cc/bike10.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-10',name:'1000cc Bike 10',cc:1000,price:1,280,000,img:'assets/images/1000cc/bike10.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike51.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 11</h3>
+    <p class="text-sm text-gray-500">₹1,288,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+11&cc=1000&price=1,288,000&img=assets/images/1000cc/bike11.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-11',name:'1000cc Bike 11',cc:1000,price:1,288,000,img:'assets/images/1000cc/bike11.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike52.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 12</h3>
+    <p class="text-sm text-gray-500">₹1,296,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+12&cc=1000&price=1,296,000&img=assets/images/1000cc/bike12.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-12',name:'1000cc Bike 12',cc:1000,price:1,296,000,img:'assets/images/1000cc/bike12.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike53.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 13</h3>
+    <p class="text-sm text-gray-500">₹1,304,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+13&cc=1000&price=1,304,000&img=assets/images/1000cc/bike13.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-13',name:'1000cc Bike 13',cc:1000,price:1,304,000,img:'assets/images/1000cc/bike13.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike54.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 14</h3>
+    <p class="text-sm text-gray-500">₹1,312,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+14&cc=1000&price=1,312,000&img=assets/images/1000cc/bike14.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-14',name:'1000cc Bike 14',cc:1000,price:1,312,000,img:'assets/images/1000cc/bike14.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike55.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 15</h3>
+    <p class="text-sm text-gray-500">₹1,320,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+15&cc=1000&price=1,320,000&img=assets/images/1000cc/bike15.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-15',name:'1000cc Bike 15',cc:1000,price:1,320,000,img:'assets/images/1000cc/bike15.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike56.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 16</h3>
+    <p class="text-sm text-gray-500">₹1,328,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+16&cc=1000&price=1,328,000&img=assets/images/1000cc/bike16.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-16',name:'1000cc Bike 16',cc:1000,price:1,328,000,img:'assets/images/1000cc/bike16.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike57.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 17</h3>
+    <p class="text-sm text-gray-500">₹1,336,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+17&cc=1000&price=1,336,000&img=assets/images/1000cc/bike17.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-17',name:'1000cc Bike 17',cc:1000,price:1,336,000,img:'assets/images/1000cc/bike17.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike58.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 18</h3>
+    <p class="text-sm text-gray-500">₹1,344,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+18&cc=1000&price=1,344,000&img=assets/images/1000cc/bike18.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-18',name:'1000cc Bike 18',cc:1000,price:1,344,000,img:'assets/images/1000cc/bike18.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike59.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 19</h3>
+    <p class="text-sm text-gray-500">₹1,352,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+19&cc=1000&price=1,352,000&img=assets/images/1000cc/bike19.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-19',name:'1000cc Bike 19',cc:1000,price:1,352,000,img:'assets/images/1000cc/bike19.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+    <img src="bike60.jpg" class="w-full h-40 object-cover rounded-lg mb-3">
+    <h3 class="font-bold">1000cc Bike 20</h3>
+    <p class="text-sm text-gray-500">₹1,360,000</p>
+    <div class="mt-3 flex gap-2">
+      <a href="bike-detail.html?name=1000cc+Bike+20&cc=1000&price=1,360,000&img=assets/images/1000cc/bike20.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+      <button onclick="addToCompare({id:'1000cc-20',name:'1000cc Bike 20',cc:1000,price:1,360,000,img:'assets/images/1000cc/bike20.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+    </div>
+  </div>
+</div></section></main><footer class="mt-16 bg-gray-900 text-gray-300 py-8 text-center"><p>© 2025 BikeInfo</p></footer><script src="assets/js/main.js"></script><script src="assets/js/compare.js"></script><script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script><script>AOS.init();function updateCmpCount(){ const c = JSON.parse(localStorage.getItem('compareList')||'[]'); document.getElementById('cmpCount').textContent = c.length;}setInterval(updateCmpCount,500);</script></body></html>

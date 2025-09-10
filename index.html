@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>BikeInfo — Home</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="style.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+<header class="fixed w-full z-50 bg-white/80 dark:bg-gray-800/80 backdrop-blur">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-yellow-500 flex items-center justify-center font-extrabold text-black">BI</div><div><div class="text-lg font-bold">BikeInfo</div><div class="text-xs text-gray-600 dark:text-gray-300">Find · Compare · Ride</div></div></a>
+    <nav class="hidden md:flex gap-6 items-center">
+      <a href="index.html">Home</a><a href="bikes.html">Bikes</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+      <a href="login.html" class="px-4 py-2 bg-yellow-500 text-black rounded-lg">Login</a>
+    </nav>
+  </div>
+</header>
+
+<main class="pt-28 max-w-7xl mx-auto px-6">
+  <section class="grid md:grid-cols-2 gap-8 items-center">
+    <div data-aos="fade-up">
+      <h1 class="text-4xl font-extrabold">Find your next ride — 150cc, 600cc, 1000cc</h1>
+      <p class="mt-4 text-gray-600 dark:text-gray-300">Demo site with categorized bike listings and compare feature.</p>
+      <div class="mt-6 flex gap-3">
+        <a href="bikes.html#150cc" class="px-4 py-2 bg-yellow-500 text-black rounded">150cc (20)</a>
+        <a href="bikes.html#600cc" class="px-4 py-2 bg-yellow-500 text-black rounded">600cc (20)</a>
+        <a href="bikes.html#1000cc" class="px-4 py-2 bg-yellow-500 text-black rounded">1000cc (20)</a>
+      </div>
+    </div>
+    <div data-aos="zoom-in">
+      <img src="bike60.jpg" alt="hero" class="w-full rounded-2xl shadow-lg">
+    </div>
+  </section>
+
+  <section class="mt-12">
+    <h2 class="text-2xl font-bold mb-6">Popular</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+        <img src="bike2.jpg" class="w-full h-44 object-cover rounded-lg mb-3">
+        <h3 class="font-bold">150cc Bike 2</h3>
+        <p class="text-sm text-gray-500">₹85,000</p>
+        <div class="mt-3 flex gap-2">
+          <a href="bike-detail.html?name=150cc+Bike+2&cc=150&price=85000&img=assets/images/150cc/bike2.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+          <button onclick="addToCompare({id:'150-2',name:'150cc Bike 2',cc:150,price:85000,img:'assets/images/150cc/bike2.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+        </div>
+      </div>
+      <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+        <img src="bike31.jpg" class="w-full h-44 object-cover rounded-lg mb-3">
+        <h3 class="font-bold">600cc Bike 1</h3>
+        <p class="text-sm text-gray-500">₹600,000</p>
+        <div class="mt-3 flex gap-2">
+          <a href="bike-detail.html?name=600cc+Bike+1&cc=600&price=600000&img=assets/images/600cc/bike1.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+          <button onclick="addToCompare({id:'600-1',name:'600cc Bike 1',cc:600,price:600000,img:'assets/images/600cc/bike1.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+        </div>
+      </div>
+      <div class="bg-white dark:bg-gray-800 p-4 rounded-2xl shadow">
+        <img src="bike51.jpg" class="w-full h-44 object-cover rounded-lg mb-3">
+        <h3 class="font-bold">1000cc Bike 1</h3>
+        <p class="text-sm text-gray-500">₹1,200,000</p>
+        <div class="mt-3 flex gap-2">
+          <a href="bike-detail.html?name=1000cc+Bike+1&cc=1000&price=1200000&img=assets/images/1000cc/bike1.jpg" class="px-3 py-2 bg-yellow-500 text-black rounded">View</a>
+          <button onclick="addToCompare({id:'1000-1',name:'1000cc Bike 1',cc:1000,price:1200000,img:'assets/images/1000cc/bike1.jpg'})" class="px-3 py-2 bg-gray-200 rounded">Compare</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="mt-16 bg-gray-900 text-gray-300 py-8 text-center">
+  <p>© 2025 BikeInfo</p>
+</footer>
+
+<script src="main.js"></script>
+<script src="compare.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>AOS.init();</script>
+</body>
+</html>

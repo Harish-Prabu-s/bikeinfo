@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Compare Bikes</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="style.css" rel="stylesheet"><link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+<header class="fixed w-full z-50 bg-white/80 dark:bg-gray-800/80 backdrop-blur"><div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between"><a href="index.html" class="flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-yellow-500 flex items-center justify-center font-extrabold text-black">BI</div><div class="text-lg font-bold">BikeInfo</div></a><nav class="hidden md:flex gap-6 items-center"><a href="index.html">Home</a><a href="bikes.html">Bikes</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="login.html" class="px-4 py-2 bg-yellow-500 text-black rounded-lg">Login</a></nav></div></header>
+<main class="pt-28 max-w-7xl mx-auto px-6">
+  <h1 class="text-3xl font-extrabold mb-8">Compare Bikes</h1>
+  <div id="compareContainer" class="overflow-x-auto"></div>
+  <div class="mt-8 flex gap-4"><a href="bikes.html" class="px-6 py-3 bg-gray-200 rounded">Back to Bikes</a><button id="clearBtn" class="px-6 py-3 bg-red-500 text-white rounded">Clear Compare</button></div>
+</main>
+<footer class="mt-16 bg-gray-900 text-gray-300 py-8 text-center"><p>© 2025 BikeInfo</p></footer>
+<script src="main.js"></script>
+<script>
+function renderCompare(){
+  const list = JSON.parse(localStorage.getItem('compareList')||'[]');
+  const container = document.getElementById('compareContainer');
+  if(list.length===0){ container.innerHTML = '<p class="text-center text-gray-500">No bikes added to compare.</p>'; return;}
+  let cols = list.map(b=>`<th class="p-3 text-center">${b.name}</th>`).join('');
+  let imgs = list.map(b=>`<td class="p-3 text-center"><img src="${b.img}" class="w-40 mx-auto rounded-lg shadow"></td>`).join('');
+  let engines = list.map(b=>`<td class="p-3 text-center">${b.cc} cc</td>`).join('');
+  let prices = list.map(b=>`<td class="p-3 text-center">₹${Number(b.price).toLocaleString('en-IN')}</td>`).join('');
+  let views = list.map(b=>`<td class="p-3 text-center"><a href="bike-detail.html?name=${encodeURIComponent(b.name)}&cc=${b.cc}&price=${b.price}&img=${encodeURIComponent(b.img)}" class="px-4 py-2 bg-yellow-500 text-black rounded">View</a></td>`).join('');
+  container.innerHTML = `<table class="min-w-full border border-gray-300 text-sm"><thead class="bg-gray-200"><tr><th class="p-3 text-left">Spec</th>${cols}</tr></thead><tbody><tr><td class="p-3 font-semibold">Image</td>${imgs}</tr><tr><td class="p-3 font-semibold">Engine</td>${engines}</tr><tr><td class="p-3 font-semibold">Price</td>${prices}</tr><tr><td class="p-3 font-semibold">View</td>${views}</tr></tbody></table>`;
+}
+document.getElementById('clearBtn').addEventListener('click', ()=>{ localStorage.removeItem('compareList'); renderCompare();});
+renderCompare();
+</script>
+</body>
+</html>
